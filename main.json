@@ -1,0 +1,25 @@
+{
+"name": "Ardi",
+"surname": "Gashi",
+"age": 17,
+"address":{
+    "street":"123 Main Street",
+    "city":"Pristina",
+    "state":"LA",
+    "postal_code":"86377"
+  },
+
+  "contacts":[
+    {
+      "type": "Email",
+      "value": "jonbehra@gmail.com"
+    }
+
+    {
+        
+      "contact": "Number",
+      "phonenumber": "049888666"
+
+    }
+  ]
+}
